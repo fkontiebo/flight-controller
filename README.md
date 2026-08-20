@@ -51,4 +51,4 @@ Quelques réglages firmware sont identifiés mais pas encore appliqués : activa
 
 ## Licence
 
-À définir.
+Libre d'utilisation.
