@@ -1,0 +1,99 @@
+# ============================================
+#  .gitattributes — Projet embarqué
+# ============================================
+
+# Par défaut : Git détecte et normalise en LF dans le dépôt
+* text=auto
+
+# --- Code source ---
+*.c        text eol=lf
+*.h        text eol=lf
+*.cpp      text eol=lf
+*.hpp      text eol=lf
+*.s        text eol=lf
+*.S        text eol=lf
+*.ld       text eol=lf
+*.py       text eol=lf
+*.rs       text eol=lf
+*.vhd      text eol=lf
+*.vhdl     text eol=lf
+*.v        text eol=lf
+
+# --- Web / supervision ---
+*.js       text eol=lf
+*.jsx      text eol=lf
+*.ts       text eol=lf
+*.tsx      text eol=lf
+*.css      text eol=lf
+*.html     text eol=lf
+*.json     text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
+
+# --- Build & scripts ---
+*.sh       text eol=lf
+Makefile   text eol=lf
+*.mk       text eol=lf
+*.cmake    text eol=lf
+CMakeLists.txt text eol=lf
+*.bat      text eol=crlf
+*.cmd      text eol=crlf
+*.ps1      text eol=crlf
+
+# --- Docs & config ---
+*.md       text eol=lf
+*.txt      text eol=lf
+*.csv      text eol=lf
+*.tex      text eol=lf
+*.cfg      text eol=lf
+*.ini      text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# --- STM32CubeMX / IDE ---
+*.ioc      text eol=lf
+*.launch   text eol=lf
+*.cproject text eol=lf
+*.project  text eol=lf
+
+# --- KiCad (texte, diffables) ---
+*.kicad_pcb  text eol=lf
+*.kicad_sch  text eol=lf
+*.kicad_pro  text eol=lf
+*.kicad_sym  text eol=lf
+*.kicad_mod  text eol=lf
+*.kicad_dru  text eol=lf
+*.net        text eol=lf
+*.gbr        text eol=lf
+*.drl        text eol=lf
+
+# --- Binaires : jamais de conversion ---
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.gif      binary
+*.ico      binary
+*.pdf      binary
+*.zip      binary
+*.7z       binary
+*.tar.gz   binary
+*.bin      binary
+*.elf      binary
+*.hex      binary
+*.hxx      binary
+*.o        binary
+*.a        binary
+*.so       binary
+*.dll      binary
+*.exe      binary
+*.step     binary
+*.stp      binary
+*.stl      binary
+*.wrl      binary
+*.pptx     binary
+*.docx     binary
+*.xlsx     binary
+*.mp4      binary
+*.sof      binary
+*.pof      binary
+*.qar      binary

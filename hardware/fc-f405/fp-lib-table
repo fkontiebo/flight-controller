@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "fc-f405")(type "KiCad")(uri "${KIPRJMOD}/fc-f405.pretty")(options "")(descr ""))
+)
