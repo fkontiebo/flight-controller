@@ -2344,12 +2344,6 @@
 		(uuid "21186857-51a2-4980-8eaa-106852a20548")
 	)
 	(junction
-		(at 133.35 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2390c3f4-6648-4c06-85e7-d2856fc99d8f")
-	)
-	(junction
 		(at 143.51 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4016,71 +4010,6 @@
 			(project "fc-f405"
 				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/00501988-e4c8-4e3a-87bd-e9e3a4969fdb"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 133.35 128.27 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "38408a61-2d7d-40f1-ad56-f781366536eb")
-		(property "Reference" "#FLG03"
-			(at 133.35 130.175 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 134.112 131.572 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 133.35 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 133.35 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7bcf4fee-5c46-44c5-9080-773370cfee7e")
-		)
-		(instances
-			(project "fc-f405"
-				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/00501988-e4c8-4e3a-87bd-e9e3a4969fdb"
-					(reference "#FLG03")
 					(unit 1)
 				)
 			)
