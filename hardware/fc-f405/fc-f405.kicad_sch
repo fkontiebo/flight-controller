@@ -12,7 +12,7 @@
 	)
 	(lib_symbols)
 	(sheet
-		(at 15.24 15.24)
+		(at 16.51 15.24)
 		(size 132.08 69.85)
 		(fields_autoplaced yes)
 		(stroke
@@ -24,7 +24,7 @@
 		)
 		(uuid "00501988-e4c8-4e3a-87bd-e9e3a4969fdb")
 		(property "Sheetname" "power"
-			(at 15.24 14.5284 0)
+			(at 16.51 14.5284 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33,7 +33,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 15.24 85.6746 0)
+			(at 16.51 85.6746 0)
 			(effects
 				(font
 					(size 1.27 1.27)
