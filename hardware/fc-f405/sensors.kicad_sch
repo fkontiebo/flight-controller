@@ -1071,16 +1071,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MF" "TDK InvenSense"
+			(property "Description" "Accelerometer, Gyroscope, 6 Axis Sensor I²C, SPI Output"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1090,7 +1081,7 @@
 					(hide yes)
 				)
 			)
-			(property "DESCRIPTION" "Accelerometer, Gyroscope, 6 Axis Sensor I²C, SPI Output"
+			(property "MF" "TDK InvenSense"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2321,7 +2312,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 213.36 124.1552 0)
 			(effects
 				(font
@@ -2388,7 +2379,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 181.61 141.478 90)
 			(effects
 				(font
@@ -2458,7 +2449,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 119.0752 92.71 0)
 			(effects
 				(font
@@ -2528,7 +2519,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 104.4448 68.58 0)
 			(effects
 				(font
@@ -2752,7 +2743,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 107.6452 107.95 0)
 			(effects
 				(font
@@ -2954,7 +2945,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 235.2548 38.1 0)
 			(effects
 				(font
@@ -3156,7 +3147,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 178.562 41.91 90)
 			(effects
 				(font
@@ -3290,7 +3281,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ICM-20602:PQFN50P300X300X80-16N"
+		(property "Footprint" "PQFN50P300X300X80-16N"
 			(at 81.28 95.25 0)
 			(effects
 				(font
@@ -3926,7 +3917,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 194.31 144.018 90)
 			(effects
 				(font
@@ -4126,7 +4117,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DPS310XTSA1:XDCR_DPS310XTSA1"
+		(property "Footprint" "XDCR_DPS310XTSA1"
 			(at 204.47 48.26 0)
 			(effects
 				(font
@@ -4599,7 +4590,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 115.8748 68.58 0)
 			(effects
 				(font
@@ -4798,7 +4789,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 186.182 124.46 90)
 			(effects
 				(font
@@ -4868,7 +4859,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 218.7448 43.18 0)
 			(effects
 				(font

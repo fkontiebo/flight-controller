@@ -746,6 +746,151 @@
 				)
 			)
 		)
+		(symbol "Device:D_Zener_Filled"
+			(pin_numbers hide)
+			(pin_names
+				(offset 1.016) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener_Filled"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Zener diode, filled shape"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Zener_Filled_0_1"
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "D_Zener_Filled_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Device:L"
 			(pin_numbers hide)
 			(pin_names
@@ -1049,7 +1194,7 @@
 				)
 			)
 		)
-		(symbol "Device:Q_PMOS_GDS"
+		(symbol "Device:Q_PMOS_GSD"
 			(pin_names
 				(offset 0) hide)
 			(exclude_from_sim no)
@@ -1064,7 +1209,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Q_PMOS_GDS"
+			(property "Value" "Q_PMOS_GSD"
 				(at 5.08 -1.27 0)
 				(effects
 					(font
@@ -1091,7 +1236,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "P-MOSFET transistor, gate/drain/source"
+			(property "Description" "P-MOSFET transistor, gate/source/drain"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1109,7 +1254,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "Q_PMOS_GDS_0_1"
+			(symbol "Q_PMOS_GSD_0_1"
 				(polyline
 					(pts
 						(xy 0.254 0) (xy -2.54 0)
@@ -1276,7 +1421,7 @@
 					)
 				)
 			)
-			(symbol "Q_PMOS_GDS_1_1"
+			(symbol "Q_PMOS_GSD_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -1296,9 +1441,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 5.08 270)
+					(at 2.54 -5.08 90)
 					(length 2.54)
-					(name "D"
+					(name "S"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1314,9 +1459,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 -5.08 90)
+					(at 2.54 5.08 270)
 					(length 2.54)
-					(name "S"
+					(name "D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2351,6 +2496,12 @@
 		(uuid "19740f48-8611-4a4b-81ef-77ee4a60ec01")
 	)
 	(junction
+		(at 134.62 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c8b1abd-ebc2-4f6e-bc5d-7a9155f3be10")
+	)
+	(junction
 		(at 274.32 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2445,6 +2596,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8489268c-e57f-436c-927f-f00a0547395c")
+	)
+	(junction
+		(at 128.27 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "920acf2b-37f7-416d-8ac9-2b341edc7749")
 	)
 	(junction
 		(at 125.73 181.61)
@@ -2545,16 +2702,6 @@
 			(type default)
 		)
 		(uuid "0010c586-c552-4579-8e79-b090fbfe9f99")
-	)
-	(wire
-		(pts
-			(xy 133.35 128.27) (xy 133.35 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02207181-5e62-4f93-bbc2-f9b79af19de7")
 	)
 	(wire
 		(pts
@@ -2778,16 +2925,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 109.22) (xy 140.97 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31a074b2-6370-4c69-9d6e-abbe1ce9b03e")
-	)
-	(wire
-		(pts
 			(xy 189.23 172.72) (xy 189.23 175.26)
 		)
 		(stroke
@@ -2848,6 +2985,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 116.84) (xy 128.27 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d94a1c8-bc4b-4d36-b6b4-1e117ce3aca1")
+	)
+	(wire
+		(pts
 			(xy 245.11 100.33) (xy 251.46 100.33)
 		)
 		(stroke
@@ -2875,6 +3022,16 @@
 			(type default)
 		)
 		(uuid "41424c83-c2d2-4d29-b2f1-63b97ced8f1a")
+	)
+	(wire
+		(pts
+			(xy 134.62 109.22) (xy 134.62 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41f61c71-4af7-4fd1-87e9-c29c85aa51eb")
 	)
 	(wire
 		(pts
@@ -2915,6 +3072,16 @@
 			(type default)
 		)
 		(uuid "4eb24a35-b898-4f5d-b7fe-248546a936d0")
+	)
+	(wire
+		(pts
+			(xy 134.62 109.22) (xy 140.97 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52b070dc-6149-4338-8d7a-67dde1147739")
 	)
 	(wire
 		(pts
@@ -2968,7 +3135,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 109.22) (xy 140.97 102.87)
+			(xy 140.97 109.22) (xy 140.97 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3098,7 +3265,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 109.22) (xy 116.84 109.22)
+			(xy 109.22 109.22) (xy 113.03 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3428,13 +3595,23 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 109.22) (xy 128.27 109.22)
+			(xy 120.65 109.22) (xy 123.19 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ce43c176-ee27-4676-a3ff-179ad6253a06")
+	)
+	(wire
+		(pts
+			(xy 128.27 120.65) (xy 134.62 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d72d6a75-f5eb-4f13-9b6b-02c8f54ee191")
 	)
 	(wire
 		(pts
@@ -3558,7 +3735,17 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 128.27) (xy 133.35 128.27)
+			(xy 133.35 109.22) (xy 134.62 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f87727fa-fb9b-4d47-8095-f1077f9e2401")
+	)
+	(wire
+		(pts
+			(xy 143.51 128.27) (xy 128.27 128.27)
 		)
 		(stroke
 			(width 0)
@@ -3599,7 +3786,7 @@
 	)
 	(global_label "VBAT_SENSE"
 		(shape input)
-		(at 140.97 102.87 90)
+		(at 140.97 93.98 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3609,7 +3796,7 @@
 		)
 		(uuid "31b2857d-06fc-41b0-827d-406fea50a3e7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.97 88.4549 90)
+			(at 140.97 79.5649 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3659,6 +3846,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape input)
+		(at 109.22 109.22 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "860b6e45-ffdb-498e-8961-5bd15d5dbd75")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 116.62 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -3822,7 +4031,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 133.35 120.65 0)
+		(at 128.27 124.46 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3831,7 +4040,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b08959a-e522-4065-8b92-c576fed967e8")
 		(property "Reference" "R7"
-			(at 135.89 119.3799 0)
+			(at 130.81 123.1899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3840,7 +4049,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 135.89 121.9199 0)
+			(at 130.81 125.7299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3848,8 +4057,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 131.572 120.65 90)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 126.492 124.46 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3858,7 +4067,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 133.35 120.65 0)
+			(at 128.27 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3867,7 +4076,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 133.35 120.65 0)
+			(at 128.27 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3983,7 +4192,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 226.822 132.08 90)
 			(effects
 				(font
@@ -4020,6 +4229,75 @@
 			(project "fc-f405"
 				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/00501988-e4c8-4e3a-87bd-e9e3a4969fdb"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener_Filled")
+		(at 134.62 116.84 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "109cddf3-1bfe-4105-bff9-2cd6dea2d62b")
+		(property "Reference" "D7"
+			(at 137.16 115.5699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "15 V"
+			(at 133.604 119.126 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 134.62 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode, filled shape"
+			(at 134.62 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d8e9a5cc-ac35-44b8-ab83-4e431d581b1d")
+		)
+		(pin "1"
+			(uuid "68012bd6-6b35-4186-997a-63aa70edb1ab")
+		)
+		(instances
+			(project "fc-f405"
+				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/00501988-e4c8-4e3a-87bd-e9e3a4969fdb"
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -4176,7 +4454,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SMBJ16A"
+		(property "Value" "SMBJ30A"
 			(at 146.05 119.3799 90)
 			(effects
 				(font
@@ -4360,33 +4638,32 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Q_PMOS_GDS")
-		(at 133.35 111.76 90)
+		(lib_id "Device:Q_PMOS_GSD")
+		(at 128.27 111.76 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "61fca49c-8144-401e-a8b3-c1df861d4c40")
 		(property "Reference" "Q1"
-			(at 133.35 102.87 90)
+			(at 128.27 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "Q_PMOS_GDS"
-			(at 133.35 105.41 90)
+		(property "Value" "Si2309CDS-T1-GE3"
+			(at 129.794 101.092 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 130.81 106.68 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 125.73 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4395,7 +4672,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 133.35 111.76 0)
+			(at 128.27 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4403,8 +4680,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "P-MOSFET transistor, gate/drain/source"
-			(at 133.35 111.76 0)
+		(property "Description" "P-MOSFET transistor, gate/source/drain"
+			(at 128.27 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4448,8 +4725,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
-			(at 173.99 120.65 0)
+		(property "Value" "100 µF 50 V"
+			(at 168.91 120.142 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4457,7 +4734,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10.5"
 			(at 174.9552 121.92 0)
 			(effects
 				(font
@@ -4527,7 +4804,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 275.2852 111.76 0)
 			(effects
 				(font
@@ -4654,7 +4931,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "523k"
+		(property "Value" "442 kΩ"
 			(at 185.42 116.8399 0)
 			(effects
 				(font
@@ -4663,7 +4940,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 181.102 115.57 90)
 			(effects
 				(font
@@ -4733,7 +5010,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 189.992 128.27 90)
 			(effects
 				(font
@@ -4949,7 +5226,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 291.592 105.41 90)
 			(effects
 				(font
@@ -5085,7 +5362,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 229.5652 143.51 0)
 			(effects
 				(font
@@ -5155,7 +5432,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 197.8152 172.72 0)
 			(effects
 				(font
@@ -5222,7 +5499,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "IND_BOURNS_SRN6045"
 			(at 255.27 100.33 0)
 			(effects
 				(font
@@ -5283,7 +5560,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "84.5k"
+		(property "Value" "37,4 kΩ"
 			(at 185.42 129.5399 0)
 			(effects
 				(font
@@ -5292,7 +5569,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 181.102 128.27 90)
 			(effects
 				(font
@@ -5342,7 +5619,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "af25a317-72da-4a8b-aabb-5475d68c3263")
 		(property "Reference" "C2"
 			(at 166.37 116.8399 0)
@@ -5353,8 +5629,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF"
-			(at 166.37 119.3799 0)
+		(property "Value" "2,2 µF 50 V X7R"
+			(at 162.814 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5432,7 +5708,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 291.592 119.38 90)
 			(effects
 				(font
@@ -5502,7 +5778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMC"
 			(at 245.11 107.95 0)
 			(effects
 				(font
@@ -5589,7 +5865,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 117.8052 177.8 0)
 			(effects
 				(font
@@ -5724,7 +6000,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 126.6952 177.8 0)
 			(effects
 				(font
@@ -5793,7 +6069,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 168.6052 171.45 0)
 			(effects
 				(font
@@ -5968,7 +6244,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 120.65 109.22 90)
+		(at 116.84 109.22 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5977,15 +6253,15 @@
 		(fields_autoplaced yes)
 		(uuid "de8a7274-a8eb-4d34-a235-34203d7050ae")
 		(property "Reference" "F1"
-			(at 120.65 102.87 90)
+			(at 116.84 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "2 A / 30 V"
-			(at 120.65 105.41 90)
+		(property "Value" "2 A / 50 V"
+			(at 116.84 105.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5993,7 +6269,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
-			(at 125.73 107.95 0)
+			(at 121.92 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6003,7 +6279,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 120.65 109.22 0)
+			(at 116.84 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6012,7 +6288,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 120.65 109.22 0)
+			(at 116.84 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6061,7 +6337,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 226.06 99.3648 0)
 			(effects
 				(font
@@ -6131,7 +6407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 239.7252 139.7 0)
 			(effects
 				(font
@@ -6200,7 +6476,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 190.1952 172.72 0)
 			(effects
 				(font
@@ -6267,7 +6543,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Taiyo-Yuden_NR-40xx"
 			(at 179.07 162.56 0)
 			(effects
 				(font
@@ -6336,7 +6612,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal"
 			(at 104.14 109.22 0)
 			(effects
 				(font
@@ -6386,7 +6662,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f4bd12c9-da3b-4f86-8b88-03403ce286e6")
 		(property "Reference" "C1"
 			(at 156.21 116.8399 0)
@@ -6397,8 +6672,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF"
-			(at 156.21 119.3799 0)
+		(property "Value" "2,2 µF 50 V X7R"
+			(at 155.194 122.174 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6476,7 +6751,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 263.8552 111.76 0)
 			(effects
 				(font
