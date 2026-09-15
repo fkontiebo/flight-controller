@@ -3,4 +3,5 @@
   (lib (name "fc-f405")(type "KiCad")(uri "${KIPRJMOD}/fc-f405.pretty")(options "")(descr ""))
   (lib (name "snapmagic_IMU")(type "KiCad")(uri "${KIPRJMOD}/lib/composant.pretty")(options "")(descr ""))
   (lib (name "snapmagic_BMP")(type "KiCad")(uri "${KIPRJMOD}/lib/composant.pretty")(options "")(descr ""))
+  (lib (name "Library")(type "KiCad")(uri "${KIPRJMOD}/Library.pretty")(options "")(descr ""))
 )

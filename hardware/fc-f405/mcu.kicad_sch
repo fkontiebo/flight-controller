@@ -2169,6 +2169,88 @@
 				)
 			)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers hide)
 			(pin_names
@@ -2652,22 +2734,10 @@
 		(uuid "0bc5d554-759a-44bc-b7d1-b06564c0a12c")
 	)
 	(junction
-		(at 292.1 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "170abbf7-1430-4973-a284-aaae92f96b1a")
-	)
-	(junction
 		(at 191.77 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "17ce1312-c8e1-4523-904a-230a5c443ba4")
-	)
-	(junction
-		(at 238.76 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1924af2a-a6d7-416f-8df2-27670b16b0d3")
 	)
 	(junction
 		(at 85.09 64.77)
@@ -2686,18 +2756,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "321edb94-6137-4dba-ae47-10fbd197513d")
-	)
-	(junction
-		(at 299.72 180.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3c57c105-d0af-4b98-821a-b3bead87f867")
-	)
-	(junction
-		(at 172.72 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4270d967-d3dc-4fe7-b37d-b69c80c6c492")
 	)
 	(junction
 		(at 238.76 111.76)
@@ -2764,12 +2822,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "957d9a3f-34f7-4c9f-9d7d-92a124fb62a0")
-	)
-	(junction
-		(at 292.1 193.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9f2ad916-7115-4a0c-a33c-630128a4182d")
 	)
 	(junction
 		(at 158.75 181.61)
@@ -2850,12 +2902,20 @@
 		(uuid "5afda54b-7f8a-4d44-ad57-04008f24b3bb")
 	)
 	(no_connect
+		(at 226.06 172.72)
+		(uuid "7407aba5-ea86-4ed5-b07e-5c3fe51e686d")
+	)
+	(no_connect
 		(at 226.06 154.94)
 		(uuid "7ad350f0-ca91-479b-9eba-2d6ed51c1568")
 	)
 	(no_connect
 		(at 226.06 149.86)
 		(uuid "7c4b20b1-b03d-4c0b-8a07-8e2df244320a")
+	)
+	(no_connect
+		(at 226.06 137.16)
+		(uuid "98cea39c-fb80-4ca2-a772-b7e6ac0ccda5")
 	)
 	(no_connect
 		(at 261.62 139.7)
@@ -2945,16 +3005,6 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 180.34) (xy 299.72 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13b971f9-6d97-434a-8090-9a7b6241f4c8")
-	)
-	(wire
-		(pts
 			(xy 261.62 162.56) (xy 269.24 162.56)
 		)
 		(stroke
@@ -3012,16 +3062,6 @@
 			(type default)
 		)
 		(uuid "22cefa29-0a13-4830-88c8-f69378e5e02e")
-	)
-	(wire
-		(pts
-			(xy 148.59 96.52) (xy 148.59 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25f93996-99ed-4092-a0ad-9c8a94a099d5")
 	)
 	(wire
 		(pts
@@ -3115,7 +3155,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 113.03) (xy 238.76 111.76)
+			(xy 238.76 111.76) (xy 238.76 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3235,16 +3275,6 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 180.34) (xy 304.8 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "458aa93c-a0a5-4965-a342-65482b2c1e51")
-	)
-	(wire
-		(pts
 			(xy 261.62 175.26) (xy 269.24 175.26)
 		)
 		(stroke
@@ -3252,6 +3282,16 @@
 			(type default)
 		)
 		(uuid "4753119d-4492-4a4d-b809-ca7137e57e26")
+	)
+	(wire
+		(pts
+			(xy 261.62 180.34) (xy 269.24 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "497e6c69-7ec0-4852-b25d-f94eb7a1fe5e")
 	)
 	(wire
 		(pts
@@ -3285,16 +3325,6 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 193.04) (xy 292.1 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d9c966e-78d8-444c-b91d-665dc1e3a141")
-	)
-	(wire
-		(pts
 			(xy 218.44 132.08) (xy 226.06 132.08)
 		)
 		(stroke
@@ -3312,16 +3342,6 @@
 			(type default)
 		)
 		(uuid "4e37c371-db5d-4813-adb7-451cb8310973")
-	)
-	(wire
-		(pts
-			(xy 292.1 182.88) (xy 292.1 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "506c0b02-62c6-43eb-8a54-6816c7426a4b")
 	)
 	(wire
 		(pts
@@ -3362,26 +3382,6 @@
 			(type default)
 		)
 		(uuid "588f9390-96f5-4b92-85c8-6c4a7f628f56")
-	)
-	(wire
-		(pts
-			(xy 299.72 193.04) (xy 292.1 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "594e7e44-10a9-455b-b3c2-1e36a409d4e8")
-	)
-	(wire
-		(pts
-			(xy 299.72 190.5) (xy 299.72 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ed53d57-1866-4a0f-a0c8-d7f03980dd31")
 	)
 	(wire
 		(pts
@@ -3505,16 +3505,6 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 137.16) (xy 226.06 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86886c70-be9c-4abf-8554-b2957468417a")
-	)
-	(wire
-		(pts
 			(xy 251.46 110.49) (xy 256.54 110.49)
 		)
 		(stroke
@@ -3565,6 +3555,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 177.8) (xy 269.24 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e276492-321c-414d-8f7c-978a8dd97f66")
+	)
+	(wire
+		(pts
 			(xy 172.72 106.68) (xy 172.72 110.49)
 		)
 		(stroke
@@ -3582,16 +3582,6 @@
 			(type default)
 		)
 		(uuid "92c316a7-a976-4130-af14-9b37cceecea9")
-	)
-	(wire
-		(pts
-			(xy 238.76 114.3) (xy 238.76 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94197737-c0e1-4078-ba3b-241b2beac6ae")
 	)
 	(wire
 		(pts
@@ -3655,16 +3645,6 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 180.34) (xy 299.72 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cbcd83f-cf23-4cf6-bf7e-cec8c53e5e9b")
-	)
-	(wire
-		(pts
 			(xy 246.38 111.76) (xy 248.92 111.76)
 		)
 		(stroke
@@ -3672,16 +3652,6 @@
 			(type default)
 		)
 		(uuid "9cc3c674-8631-44e2-a17f-35c423f2dc63")
-	)
-	(wire
-		(pts
-			(xy 167.64 96.52) (xy 172.72 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9efbd3bb-dca6-429d-a8d3-5a7a278ec6e1")
 	)
 	(wire
 		(pts
@@ -3815,16 +3785,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 96.52) (xy 148.59 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b505cd4d-e056-4696-81e0-26190f45e5af")
-	)
-	(wire
-		(pts
 			(xy 261.62 119.38) (xy 267.97 119.38)
 		)
 		(stroke
@@ -3882,16 +3842,6 @@
 			(type default)
 		)
 		(uuid "bf66ceb2-7ee7-453b-89d9-7339b4cff08b")
-	)
-	(wire
-		(pts
-			(xy 261.62 177.8) (xy 292.1 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0f0f654-6a5a-42f3-b8a1-68b790a46582")
 	)
 	(wire
 		(pts
@@ -3985,16 +3935,6 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 190.5) (xy 292.1 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb3de85b-8550-4bbb-b7da-ccdc08c4b7e8")
-	)
-	(wire
-		(pts
 			(xy 217.17 157.48) (xy 226.06 157.48)
 		)
 		(stroke
@@ -4012,16 +3952,6 @@
 			(type default)
 		)
 		(uuid "ccd0dce2-a8be-4901-99de-e37f5ff3d582")
-	)
-	(wire
-		(pts
-			(xy 217.17 172.72) (xy 226.06 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce4a0470-31d5-4266-8dc1-be8d83ac0c7c")
 	)
 	(wire
 		(pts
@@ -4065,16 +3995,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 113.03) (xy 238.76 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d920a094-34d0-4d04-b131-d07e077a5084")
-	)
-	(wire
-		(pts
 			(xy 107.95 78.74) (xy 120.65 78.74)
 		)
 		(stroke
@@ -4092,16 +4012,6 @@
 			(type default)
 		)
 		(uuid "dd8c279e-3b89-4527-bd4b-3ea5b8d96b39")
-	)
-	(wire
-		(pts
-			(xy 292.1 177.8) (xy 299.72 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e25df2f1-86ba-4b26-a5e0-6fc3a265943e")
 	)
 	(wire
 		(pts
@@ -4534,6 +4444,28 @@
 			)
 		)
 	)
+	(global_label "I2C_SDA"
+		(shape input)
+		(at 269.24 180.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c9a6d30-5e9f-4d3f-bea5-fd3dd11f01d6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 279.8452 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "HSE_IN"
 		(shape input)
 		(at 147.32 162.56 180)
@@ -4591,28 +4523,6 @@
 		(uuid "839e56bf-5852-480f-ae24-f2bb37ba1516")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 280.1476 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "I2C_SCL"
-		(shape input)
-		(at 299.72 177.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8437b617-7235-4b26-a9c1-e752c25fcb63")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 310.2647 177.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4684,28 +4594,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "UART5_TX"
-		(shape input)
-		(at 217.17 172.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "97a03a48-2954-4b2e-b0e6-d54815b75b48")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 205.1739 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 				(hide yes)
 			)
 		)
@@ -4789,28 +4677,6 @@
 		(uuid "9b59f14a-e2db-4134-9156-c902fcd2144c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 205.1739 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "UART5_RX"
-		(shape input)
-		(at 217.17 137.16 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9cad7980-e69f-476d-8f83-a6b0f491fc9c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 204.8715 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4930,28 +4796,6 @@
 			)
 		)
 	)
-	(global_label "I2C_SDA"
-		(shape input)
-		(at 304.8 180.34 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b381e2e6-b34e-4e18-8cf2-8b77cf2ac733")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 315.4052 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "TIM3_CH3"
 		(shape input)
 		(at 269.24 162.56 0)
@@ -4965,6 +4809,28 @@
 		(uuid "bc1c3cdc-d9ad-4150-bd2b-8093443c3e7f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 281.2361 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape input)
+		(at 269.24 177.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bea32d8e-6e1d-4233-9658-4cbd162e26d6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 279.7847 177.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5264,7 +5130,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_6x6mm_H9.5mm"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
 			(at 163.83 119.38 0)
 			(effects
 				(font
@@ -5301,76 +5167,6 @@
 			(project "fc-f405"
 				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
 					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 299.72 186.69 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "02b2948b-7ba4-40c5-a394-c6eb79146190")
-		(property "Reference" "R10"
-			(at 302.26 185.4199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k2"
-			(at 302.26 187.9599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 297.942 186.69 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 299.72 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 299.72 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fe9108a6-80df-4fde-a9ab-2b2b82843d88")
-		)
-		(pin "2"
-			(uuid "3d98d80d-cb5b-4902-9533-f5ad1fa67947")
-		)
-		(instances
-			(project "fc-f405"
-				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
-					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -5441,6 +5237,72 @@
 			(project "fc-f405"
 				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 36.83 270.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ab0ee58-9a6b-4596-9633-1b5a5ada2f55")
+		(property "Reference" "H4"
+			(at 39.37 269.2399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 39.37 271.7799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole_3.2mm_M3_Pad"
+			(at 36.83 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 36.83 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 36.83 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "fc-f405"
+				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -5576,6 +5438,72 @@
 			(project "fc-f405"
 				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
 					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 36.83 257.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ce2247b-8aad-482a-9dd5-f9ae42356191")
+		(property "Reference" "H2"
+			(at 39.37 256.5399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 39.37 259.0799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole_3.2mm_M3_Pad"
+			(at 36.83 257.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 36.83 257.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 36.83 257.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "fc-f405"
+				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -5718,142 +5646,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 292.1 186.69 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "336882a2-02ca-4eb7-a174-56c3f2e09706")
-		(property "Reference" "R9"
-			(at 294.64 185.4199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k2"
-			(at 294.64 187.9599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 290.322 186.69 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 292.1 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 292.1 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1a130c39-1f5c-4833-9678-77f2cb85a5a3")
-		)
-		(pin "2"
-			(uuid "c21c80e5-f9a6-4c26-8f7f-d4e36375a72c")
-		)
-		(instances
-			(project "fc-f405"
-				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 148.59 101.6 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "38cd4b52-bf37-421e-a89a-b92e490e486e")
-		(property "Reference" "#PWR019"
-			(at 148.59 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 148.59 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 148.59 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.59 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8ac290ae-494e-41fe-9998-3a15ead6ea8b")
-		)
-		(instances
-			(project "fc-f405"
-				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 172.72 102.87 0)
 		(unit 1)
@@ -5924,17 +5716,37 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 292.1 194.31 180)
+		(lib_id "Mechanical:MountingHole")
+		(at 36.83 264.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "406380c0-ddbd-4a17-a2db-ede7678995aa")
-		(property "Reference" "#PWR028"
-			(at 292.1 190.5 0)
+		(uuid "4a691e01-4062-4322-9297-6e6f9f2aba89")
+		(property "Reference" "H3"
+			(at 39.37 262.8899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 39.37 265.4299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole_3.2mm_M3_Pad"
+			(at 36.83 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5942,16 +5754,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 292.1 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 292.1 194.31 0)
+		(property "Datasheet" "~"
+			(at 36.83 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5959,31 +5763,19 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 292.1 194.31 0)
+		(property "Description" "Mounting Hole without connection"
+			(at 36.83 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 292.1 194.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "538d162c-3220-40fc-a66c-7d763b131f9a")
 		)
 		(instances
 			(project "fc-f405"
 				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
-					(reference "#PWR028")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -6330,73 +6122,6 @@
 			(project "fc-f405"
 				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
 					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 236.22 113.03 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f0b3c9f-5677-4e64-bdc7-0fe7a0d18d2e")
-		(property "Reference" "#FLG04"
-			(at 234.315 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 232.41 113.0299 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 236.22 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 236.22 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 236.22 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0e634c04-688f-46a7-8163-5b46609b1e65")
-		)
-		(instances
-			(project "fc-f405"
-				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
-					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -7810,6 +7535,72 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 36.83 251.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d75f1724-1743-4ea5-a9d4-c5502bfa9834")
+		(property "Reference" "H1"
+			(at 39.37 250.1899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 39.37 252.7299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole_3.2mm_M3_Pad"
+			(at 36.83 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 36.83 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 36.83 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "fc-f405"
+				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 203.2 72.39 0)
 		(unit 1)
@@ -8080,74 +7871,6 @@
 			(project "fc-f405"
 				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
 					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 162.56 96.52 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ff422cb4-0ba2-4f8d-abf7-4be2a4b7cf74")
-		(property "Reference" "SW1"
-			(at 162.56 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 162.56 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_6x6mm_H9.5mm"
-			(at 162.56 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 162.56 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 162.56 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "4b160895-128e-41b7-b886-c7337e4e0f3d")
-		)
-		(pin "1"
-			(uuid "6f735ffe-a6b7-4606-ab25-88c0f982f48d")
-		)
-		(instances
-			(project "fc-f405"
-				(path "/fbcaea1e-6a61-4d31-a418-7fdfbd7e67ed/1af9ae0d-29fe-4b64-a0fc-11b6008fe9b6"
-					(reference "SW1")
 					(unit 1)
 				)
 			)
