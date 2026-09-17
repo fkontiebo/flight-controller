@@ -3621,28 +3621,6 @@
 		)
 		(uuid "95747271-5dcb-48bd-8d60-a5ee88767d94")
 	)
-	(global_label "VBAT_SENSE"
-		(shape input)
-		(at 140.97 93.98 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "31b2857d-06fc-41b0-827d-406fea50a3e7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.97 79.5649 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "FB"
 		(shape input)
 		(at 288.29 110.49 180)
@@ -3689,22 +3667,22 @@
 	)
 	(global_label "VBAT"
 		(shape input)
-		(at 109.22 109.22 270)
+		(at 140.97 93.98 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "860b6e45-ffdb-498e-8961-5bd15d5dbd75")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 116.62 90)
+			(at 140.97 86.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
