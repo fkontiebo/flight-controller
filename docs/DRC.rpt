@@ -1,0 +1,228 @@
+** Drc report for fc-f405.kicad_pcb **
+** Created on 2026-09-23T19:53:59+0200 **
+
+** Found 61 DRC violations **
+[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(102,0000 mm, 100,0000 mm): Segment sur Edge.Cuts
+    @(130,0000 mm, 101,6000 mm): Polygone sur F.Silkscreen
+[lib_footprint_mismatch]: L’empreinte 'MountingHole_3.2mm_M3_Pad' ne correspond pas à la copie en librairie 'MountingHole'.
+    Local override; warning
+    @(133,2500 mm, 133,2500 mm): Empreinte H2
+[lib_footprint_mismatch]: L’empreinte 'MountingHole_3.2mm_M3_Pad' ne correspond pas à la copie en librairie 'MountingHole'.
+    Local override; warning
+    @(102,7500 mm, 102,7500 mm): Empreinte H1
+[lib_footprint_mismatch]: L’empreinte 'MountingHole_3.2mm_M3_Pad' ne correspond pas à la copie en librairie 'MountingHole'.
+    Local override; warning
+    @(133,2500 mm, 102,7500 mm): Empreinte H3
+[lib_footprint_mismatch]: L’empreinte 'MountingHole_3.2mm_M3_Pad' ne correspond pas à la copie en librairie 'MountingHole'.
+    Local override; warning
+    @(102,7500 mm, 133,2500 mm): Empreinte H4
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(111,0000 mm, 106,8000 mm): Texte Pcb 'V' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,6000 mm, 109,4000 mm): Texte Pcb 'RX' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(105,8000 mm, 116,2000 mm): Texte Pcb 'G' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,6000 mm, 110,6000 mm): Texte Pcb 'TX' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(105,8000 mm, 117,2000 mm): Texte Pcb 'L' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,6000 mm, 108,4000 mm): Texte Pcb '5V' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(110,0000 mm, 106,8000 mm): Texte Pcb 'I' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(109,0000 mm, 106,8000 mm): Texte Pcb 'G' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(115,5226 mm, 106,9262 mm): Texte Pcb 'M1' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(125,8494 mm, 106,4244 mm): Texte Pcb 'G' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(113,5226 mm, 106,9262 mm): Texte Pcb 'M3' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(134,1798 mm, 106,5262 mm): Texte Pcb 'CRSF' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(124,8000 mm, 106,4029 mm): Texte Pcb 'TX' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(123,6000 mm, 106,4625 mm): Texte Pcb 'RX' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(122,4470 mm, 106,4268 mm): Texte Pcb '5V' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(106,4000 mm, 117,6000 mm): Texte Pcb 'H' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(114,5226 mm, 106,9262 mm): Texte Pcb 'M2' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(105,8000 mm, 119,4000 mm): Texte Pcb '5V' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(112,5226 mm, 106,9262 mm): Texte Pcb 'M4' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(120,6000 mm, 105,2000 mm): Texte Pcb 'UART' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,6000 mm, 111,8000 mm): Texte Pcb 'G' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(116,0000 mm, 106,8000 mm): Texte Pcb 'T' on B.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,8000 mm, 118,8000 mm): Texte Pcb 'RX' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,8000 mm, 127,8000 mm): Texte Pcb '5V' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,8000 mm, 117,8000 mm): Texte Pcb 'TX' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,8000 mm, 125,8000 mm): Texte Pcb 'RX' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,8000 mm, 124,6000 mm): Texte Pcb 'G' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(106,6000 mm, 109,2000 mm): Texte Pcb 'B+ ' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,8000 mm, 119,8000 mm): Texte Pcb '5V' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(132,0000 mm, 121,8000 mm): Texte Pcb 'UART' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(132,4488 mm, 130,5263 mm): Texte Pcb 'GPS' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(106,6000 mm, 110,6000 mm): Texte Pcb 'B- ' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,8000 mm, 126,8000 mm): Texte Pcb 'TX' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(129,8000 mm, 116,6000 mm): Texte Pcb 'G' on F.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(113,8000 mm, 134,6000 mm): Référence 'boot'
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(103,0000 mm, 120,8000 mm): Référence 'CAN'
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(102,2000 mm, 126,6000 mm): Valeur 'CAN_TERM' de JP1
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(108,0000 mm, 112,4000 mm): Texte d’Empreinte SWDIO de J2
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(108,0000 mm, 111,0000 mm): Texte d’Empreinte +3v3 de J2
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(108,0000 mm, 114,0000 mm): Texte d’Empreinte SWCLK de J2
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(108,0000 mm, 116,8000 mm): Texte d’Empreinte GND de J2
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,5000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(108,0000 mm, 115,4000 mm): Texte d’Empreinte NRST de J2
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(130,0000 mm, 101,6000 mm): Polygone sur F.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(111,0000 mm, 106,8000 mm): Texte Pcb 'V' on B.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(135,2000 mm, 128,6000 mm): Texte Pcb '+' on B.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(110,0000 mm, 106,8000 mm): Texte Pcb 'I' on B.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(135,2000 mm, 127,2000 mm): Texte Pcb '-' on B.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(109,0000 mm, 106,8000 mm): Texte Pcb 'G' on B.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(106,4000 mm, 117,6000 mm): Texte Pcb 'H' on B.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(116,0000 mm, 106,8000 mm): Texte Pcb 'T' on B.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(129,8000 mm, 119,8000 mm): Texte Pcb '5V' on F.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(118,2000 mm, 124,6000 mm): Référence 'Y1'
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Local override; warning
+    @(121,8010 mm, 104,7700 mm): Texte d’Empreinte * de L1
+[silk_overlap]: Recouvrement de sérigraphie
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(129,8000 mm, 119,8000 mm): Texte Pcb '5V' on F.Silkscreen
+    @(129,3800 mm, 119,6464 mm): Segment sur F.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(136,0000 mm, 126,2000 mm): Texte d’Empreinte buzzer de J12
+    @(132,4000 mm, 126,1850 mm): Segment sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(103,0000 mm, 120,8000 mm): Référence 'CAN'
+    @(104,7850 mm, 120,4350 mm): Segment sur B.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 11 Footprint errors **
+[footprint_symbol_mismatch]: l'empreinte L1 (snapmagic_BMP:IND_BOURNS_SRN6045) ne correspond pas à celle donnée par le symbole (IND_BOURNS_SRN6045).
+    Local override; warning
+    @(126,5000 mm, 103,5000 mm): Empreinte L1
+[footprint_symbol_mismatch]: l'empreinte U4 (snapmagic_BMP:PQFN50P300X300X80-16N) ne correspond pas à celle donnée par le symbole (PQFN50P300X300X80-16N).
+    Local override; warning
+    @(118,0000 mm, 118,0000 mm): Empreinte U4
+[footprint_symbol_mismatch]: l'empreinte U5 (snapmagic_BMP:XDCR_DPS310XTSA1) ne correspond pas à celle donnée par le symbole (XDCR_DPS310XTSA1).
+    Local override; warning
+    @(110,6750 mm, 129,8750 mm): Empreinte U5
+[missing_footprint]: Empreinte manquante J9 (Conn_01x04)
+    Local override; warning
+[footprint_symbol_mismatch]: l'empreinte H1 (MountingHole:MountingHole_3.2mm_M3_Pad) ne correspond pas à celle donnée par le symbole (MountingHole_3.2mm_M3_Pad).
+    Local override; warning
+    @(102,7500 mm, 102,7500 mm): Empreinte H1
+[footprint_symbol_mismatch]: l'empreinte H2 (MountingHole:MountingHole_3.2mm_M3_Pad) ne correspond pas à celle donnée par le symbole (MountingHole_3.2mm_M3_Pad).
+    Local override; warning
+    @(133,2500 mm, 133,2500 mm): Empreinte H2
+[footprint_symbol_mismatch]: l'empreinte H3 (MountingHole:MountingHole_3.2mm_M3_Pad) ne correspond pas à celle donnée par le symbole (MountingHole_3.2mm_M3_Pad).
+    Local override; warning
+    @(133,2500 mm, 102,7500 mm): Empreinte H3
+[footprint_symbol_mismatch]: l'empreinte H4 (MountingHole:MountingHole_3.2mm_M3_Pad) ne correspond pas à celle donnée par le symbole (MountingHole_3.2mm_M3_Pad).
+    Local override; warning
+    @(102,7500 mm, 133,2500 mm): Empreinte H4
+[missing_footprint]: Empreinte manquante SW2 (SW_Push)
+    Local override; warning
+[extra_footprint]: Empreinte supplémentaire
+    Local override; warning
+    @(110,6000 mm, 134,4000 mm): Empreinte boot
+[extra_footprint]: Empreinte supplémentaire
+    Local override; warning
+    @(103,0000 mm, 117,3250 mm): Empreinte CAN
+
+** End of Report **

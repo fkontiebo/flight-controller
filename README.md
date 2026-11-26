@@ -1,54 +1,149 @@
-# fc-f405
+# CORVID F405 — Contrôleur de vol
 
-Contrôleur de vol 4 layers basé sur STM32F405RGT6, conçu comme plateforme de navigation autonome avec bus CAN.
+<p align="center">
+  <img src="image/Capture%20d'%C3%A9cran%202026-09-23%20140248.png" width="45%" alt="Vue 3D face supérieure"/>
+  <img src="image/Capture%20d'%C3%A9cran%202026-09-23%20141505.png" width="45%" alt="Vue 3D face inférieure"/>
+</p>
 
-Projet personnel, en cours de conception. Le dépôt suit l'avancement du schéma jusqu'au firmware.
+<p align="center">
+  <img src="https://img.shields.io/badge/KiCad-PCB-314CB0?logo=kicad&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MCU-STM32F405RGT6-03234B?logo=stmicroelectronics&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PCB-4%20couches-2E7D32"/>
+  <img src="https://img.shields.io/badge/montage-30.5%20%C3%97%2030.5%20mm-555"/>
+  <img src="https://img.shields.io/badge/version-v1.0-orange"/>
+</p>
 
-## Objectif
+Contrôleur de vol 4 couches basé sur un **STM32F405RGT6**, au format de fixation 30,5 × 30,5 mm, avec bus **CAN** destiné à un réseau DroneCAN. Conçu sous **KiCad**, du schéma jusqu'au modèle 3D.
 
-Concevoir une chaîne de commande complète, du matériel au logiciel embarqué : carte 30,5 × 30,5 mm au standard de fixation 30,5 mm, acquisition inertielle haute cadence, sorties moteur DShot600, et interface CAN destinée à un réseau DroneCAN. L'accent est mis sur la traçabilité des choix de conception plutôt que sur la performance brute.
+---
 
-## Matériel
+## Caractéristiques
 
 | Fonction | Composant | Interface |
 |---|---|---|
-| MCU | STM32F405RGT6, LQFP64, 168 MHz | |
-| IMU | ICM-42688-P | SPI1 à 10,5 Mbit/s, mode 3, INT1 sur EXTI4 |
+| MCU | STM32F405RGT6, LQFP64, 168 MHz | — |
+| IMU | ICM-20602 | SPI1 |
 | Baromètre | DPS310 | I2C1 |
-| Blackbox | Flash SPI | SPI3 à 21 Mbit/s, mode 0 |
-| Sorties moteur | 4 × DShot600 | TIM8 CH1-CH4 avec DMA |
-| Bus terrain | Transceiver SN65HVD230 | CAN1, 1 Mbit/s, point d'échantillonnage 85,7 % |
-| Liaisons série | 5 ports disponibles | USART1-3, UART4-5 |
+| Blackbox | Flash W25Q128JVS (128 Mbit) | SPI3 |
+| Sorties moteur | 4 × DShot600 | TIM8 CH1-CH4 + DMA |
+| Bus terrain | Transceiver SN65HVD230 + terminaison 120 Ω par jumper | CAN1 |
+| Liaisons série | Connecteurs JST-SH : CRSF, UART, GPS | USART / UART |
 | Mesure batterie | Tension et courant | ADC1 IN0 / IN1 |
-| USB | CDC Virtual COM Port | USB OTG FS, device only |
+| USB | Micro-USB, protection ESD USBLC6-2SC6 | USB OTG FS |
+| Debug | Pastilles SWD (3V3, SWDIO, SWCLK, NRST, GND) | SWD |
+| Divers | Bouton BOOT, LEDs d'état, sortie buzzer | GPIO |
 
-Horloge : quartz HSE 8 MHz, PLL /M=4 ×168 /P=2, soit SYSCLK 168 MHz, APB1 42 MHz, APB2 84 MHz, et 48 MHz exacts pour l'USB.
+### Alimentation
+
+| Étage | Composant | Rôle |
+|---|---|---|
+| Protection entrée | Polyfuse, TVS SMBJ30A, P-MOS anti-inversion | Batterie |
+| Régulateur 5 V | Buck TPS54360DDA, inductance 8,2 µH, diode B560C | Récepteur, GPS, périphériques |
+| Régulateur 3,3 V | LDO AP2112K-3.3 + filtrage ferrite (3V3A) | MCU, capteurs |
+
+Horloge : quartz HSE 8 MHz → SYSCLK 168 MHz, 48 MHz exacts pour l'USB.
+
+---
+
+## Schéma
+
+Le schéma est hiérarchique et découpé en feuilles :
+
+| Feuille | Contenu |
+|---|---|
+| [`fc-f405.kicad_sch`](hardware/fc-f405/fc-f405.kicad_sch) | Feuille racine |
+| [`power.kicad_sch`](hardware/fc-f405/power.kicad_sch) | Protection d'entrée, buck 5 V, LDO 3,3 V |
+| [`mcu.kicad_sch`](hardware/fc-f405/mcu.kicad_sch) | STM32F405, quartz, découplage, SWD, BOOT, USB |
+| [`sensors.kicad_sch`](hardware/fc-f405/sensors.kicad_sch) | IMU ICM-20602, baromètre DPS310, flash blackbox |
+| [`io.kicad_sch`](hardware/fc-f405/io.kicad_sch) | Connecteurs moteurs/ESC, UART, CRSF, GPS, CAN, buzzer |
+
+### Feuille racine
+
+<p align="center">
+  <img src="image/schema/fc-f405.svg" width="90%" alt="Schéma, feuille racine"/>
+</p>
+
+### Alimentation
+
+<p align="center">
+  <img src="image/schema/fc-f405-power.svg" width="90%" alt="Schéma, alimentation"/>
+</p>
+
+### MCU
+
+<p align="center">
+  <img src="image/schema/fc-f405-mcu.svg" width="90%" alt="Schéma, MCU"/>
+</p>
+
+### Capteurs
+
+<p align="center">
+  <img src="image/schema/fc-f405-sensors.svg" width="90%" alt="Schéma, capteurs"/>
+</p>
+
+### Entrées / sorties
+
+<p align="center">
+  <img src="image/schema/fc-f405-io.svg" width="90%" alt="Schéma, entrées/sorties"/>
+</p>
+
+---
+
+## Routage PCB
+
+Empilement 4 couches : signal / plan interne / plan interne / signal (épaisseur 1,6 mm).
+
+<p align="center">
+  <img src="image/Capture%20d'%C3%A9cran%202026-09-23%20140017.png" width="48%" alt="Routage, toutes couches"/>
+  <img src="image/Capture%20d'%C3%A9cran%202026-09-23%20140140.png" width="48%" alt="Couche inférieure B.Cu"/>
+</p>
+<p align="center"><em>Gauche : vue toutes couches (F.Cu au premier plan) — Droite : couche inférieure B.Cu</em></p>
+
+<p align="center">
+  <img src="image/Capture%20d'%C3%A9cran%202026-09-23%20140041.png" width="48%" alt="Plan interne"/>
+  <img src="image/Capture%20d'%C3%A9cran%202026-09-23%20140058.png" width="48%" alt="Plan interne"/>
+</p>
+<p align="center"><em>Plans internes (In1.Cu / In2.Cu)</em></p>
+
+---
+
+## Vues 3D
+
+<p align="center">
+  <img src="image/Capture%20d'%C3%A9cran%202026-09-23%20140248.png" width="48%" alt="Vue 3D face supérieure"/>
+  <img src="image/Capture%20d'%C3%A9cran%202026-09-23%20141505.png" width="48%" alt="Vue 3D face inférieure"/>
+</p>
+<p align="center"><em>Face supérieure : MCU, buck 5 V, USB, UART, GPS — Face inférieure : IMU, baromètre, flash, CAN, SWD, CRSF, connecteur moteurs</em></p>
+
+---
 
 ## Structure du dépôt
 
 ```
 fc-f405/
-├── firmware/   projet STM32CubeIDE et fichier .ioc
-├── hardware/   projet KiCad
-├── docs/       rapport de configuration CubeMX, spécification, allocation des broches
+├── hardware/fc-f405/   projet KiCad (schéma, PCB, bibliothèques, modèles 3D)
+├── firmware/           projet STM32CubeIDE et fichier .ioc
+├── docs/               datasheets, rapport CubeMX, rapport DRC
+├── image/              captures du routage, du rendu 3D et du schéma (image/schema/)
 └── README.md
 ```
 
+---
+
 ## État d'avancement
 
-- [x] Spécification fonctionnelle et allocation des broches
-- [x] Configuration CubeMX : horloges, périphériques, DMA, NVIC
-- [x] Génération du squelette firmware et du rapport de configuration
-- [ ] Schéma KiCad, étage d'alimentation en premier
-- [ ] Routage 4 couches et vérification DRC
+- [x] Spécification et allocation des broches (CubeMX)
+- [x] Schéma KiCad et ERC
+- [x] Assignation des empreintes et placement
+- [x] Routage 4 couches
+- [x] Modèle 3D
+- [ ] Correction des derniers avertissements DRC
+- [ ] Fichiers de fabrication (Gerber, BOM, CPL)
 - [ ] Fabrication et bring-up
-- [ ] Drivers IMU, baromètre et DShot
-- [ ] Boucle de régulation et validation
+- [ ] Drivers IMU, baromètre, DShot et boucle de régulation
 
-## Points ouverts
-
-Quelques réglages firmware sont identifiés mais pas encore appliqués : activation des interruptions globales SPI1 et SPI3 pour la gestion des erreurs en mode DMA, passage d'I2C1 en 400 kHz avec interruptions, réception GPS en DMA circulaire avec détection IDLE, et ajout du chien de garde indépendant. L'ADC ne dispose d'aucun stream DMA libre sur DMA2, une acquisition par scrutation à basse cadence est retenue pour le bring-up.
+---
 
 ## Licence
 
-Libre d'utilisation.
+Voir [LICENSE](LICENSE).
