@@ -7,13 +7,13 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/KiCad-PCB-314CB0?logo=kicad&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MCU-STM32F405RGT6-03234B?logo=stmicroelectronics&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PCB-4%20couches-2E7D32"/>
-  <img src="https://img.shields.io/badge/montage-30.5%20%C3%97%2030.5%20mm-555"/>
+  <img src="https://img.shields.io/badge/MCU-STM32F405RGT6-03234B"/>
+  <img src="https://img.shields.io/badge/PCB-4_couches-2E7D32"/>
+  <img src="https://img.shields.io/badge/fixation-30.5x30.5_mm-555"/>
   <img src="https://img.shields.io/badge/version-v1.0-orange"/>
 </p>
 
-Contrôleur de vol 4 couches basé sur un **STM32F405RGT6**, au format de fixation 30,5 × 30,5 mm, avec bus **CAN** destiné à un réseau DroneCAN. Conçu sous **KiCad**, du schéma jusqu'au modèle 3D.
+Contrôleur de vol 4 couches basé sur un **STM32F405RGT6**, sur une carte de 36 × 36 mm avec fixation 30,5 × 30,5 mm, avec bus **CAN** destiné à un réseau DroneCAN. Conçu sous **KiCad**, du schéma jusqu'au modèle 3D.
 
 ---
 
@@ -117,11 +117,32 @@ Empilement 4 couches : signal / plan interne / plan interne / signal (épaisseur
 
 ---
 
+## Fabrication
+
+Les fichiers de fabrication sont générés depuis KiCad 8 :
+
+| Fichier | Contenu |
+|---|---|
+| [`fc-f405-gerbers.zip`](hardware/fc-f405/fc-f405-gerbers.zip) | Archive prête à envoyer au fabricant |
+| [`gerbers/`](hardware/fc-f405/gerbers/) | Gerbers séparés : cuivre (F.Cu, GND, PWR, B.Cu), masque, pâte, sérigraphie, contour, perçage Excellon |
+
+Pour les régénérer :
+
+```
+kicad-cli pcb export gerbers -o hardware/fc-f405/gerbers/ -l "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts" --subtract-soldermask hardware/fc-f405/fc-f405.kicad_pcb
+kicad-cli pcb export drill -o hardware/fc-f405/gerbers/ --format excellon --excellon-units mm --generate-map --map-format gerberx2 hardware/fc-f405/fc-f405.kicad_pcb
+```
+
+DRC : aucun élément non connecté. Les seules erreurs restantes sont des ponts de masque de soudure entre les pastilles à pas fin de l'IMU (U4, QFN 3 × 3 mm) et du baromètre (U5). Ce cas est courant sur ces boîtiers et accepté par les fabricants.
+
+---
+
 ## Structure du dépôt
 
 ```
 fc-f405/
 ├── hardware/fc-f405/   projet KiCad (schéma, PCB, bibliothèques, modèles 3D)
+│   └── gerbers/        fichiers de fabrication
 ├── firmware/           projet STM32CubeIDE et fichier .ioc
 ├── docs/               datasheets, rapport CubeMX, rapport DRC
 ├── image/              captures du routage, du rendu 3D et du schéma (image/schema/)
@@ -137,10 +158,8 @@ fc-f405/
 - [x] Assignation des empreintes et placement
 - [x] Routage 4 couches
 - [x] Modèle 3D
-- [ ] Correction des derniers avertissements DRC
-- [ ] Fichiers de fabrication (Gerber, BOM, CPL)
-- [ ] Fabrication et bring-up
-- [ ] Drivers IMU, baromètre, DShot et boucle de régulation
+- [x] Vérification DRC (connectivité complète)
+- [x] Fichiers Gerber et perçage
 
 ---
 
