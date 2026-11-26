@@ -6,11 +6,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/KiCad-PCB-314CB0?logo=kicad&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MCU-STM32F405RGT6-03234B"/>
-  <img src="https://img.shields.io/badge/PCB-4_couches-2E7D32"/>
-  <img src="https://img.shields.io/badge/fixation-30.5x30.5_mm-555"/>
-  <img src="https://img.shields.io/badge/version-v1.0-orange"/>
+  <img src="image/badges/kicad.svg" alt="KiCad PCB"/>
+  <img src="image/badges/mcu.svg" alt="MCU STM32F405RGT6"/>
+  <img src="image/badges/pcb.svg" alt="PCB 4 couches"/>
+  <img src="image/badges/fixation.svg" alt="Fixation 30.5 x 30.5 mm"/>
+  <img src="image/badges/version.svg" alt="Version v1.0"/>
 </p>
 
 Contrôleur de vol 4 couches basé sur un **STM32F405RGT6**, sur une carte de 36 × 36 mm avec fixation 30,5 × 30,5 mm, avec bus **CAN** destiné à un réseau DroneCAN. Conçu sous **KiCad**, du schéma jusqu'au modèle 3D.
